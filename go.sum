@@ -12,6 +12,8 @@ github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261212014253-3d579a1d69
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261212014253-3d579a1d6913/go.mod h1:EBMkBv8pr3JhBrEdF7sy0cxfOHOHj22sPJO1CGuo1P0=
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261213043247-eaae2ef67457 h1:kcEqySVrk1bIWN3Ssz/3NA7MgYK8qjh6q43wYkFv83Y=
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261213043247-eaae2ef67457/go.mod h1:EBMkBv8pr3JhBrEdF7sy0cxfOHOHj22sPJO1CGuo1P0=
+github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261215050152-b060df2c88c0 h1:kvGtTIKChP3swTFTcr2r5ut+8IZRGaB7yLSz7relDZc=
+github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261215050152-b060df2c88c0/go.mod h1:EBMkBv8pr3JhBrEdF7sy0cxfOHOHj22sPJO1CGuo1P0=
 github.com/envoyproxy/protoc-gen-validate v1.3.3 h1:MVQghNeW+LZcmXe7SY1V36Z+WFMDjpqGAGacLe2T0ds=
 github.com/envoyproxy/protoc-gen-validate v1.3.3/go.mod h1:TsndJ/ngyIdQRhMcVVGDDHINPLWB7C82oDArY51KfB0=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
@@ -59,6 +61,8 @@ google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 h1:
 google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
 google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb h1:Pv75o/IxG1jCEKnH/tjhqX6zHQaPnAnhiYqDpHPdrcA=
 google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 h1:nRxGKu/bucda0fwCwhBvJczVLFHRq7grKdRizz2j/r4=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
 google.golang.org/grpc v1.85.0 h1:BPBCfuVRQ1qvBhKDOq9uvQllMvO59rKsYhXpp7Dd8vw=
 google.golang.org/grpc v1.85.0/go.mod h1:0rQrOD58yjal/0EaVbGBANindixsCZNQPDV3VKtaKuQ=
 google.golang.org/grpc v1.85.1 h1:Kr3YAQWURn2+s1MQ1P2VEfbUAID2sTnOByfgsilL1zg=
