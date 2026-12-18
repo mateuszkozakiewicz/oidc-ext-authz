@@ -3,7 +3,7 @@ module github.com/mateuszkozakiewicz/oidc-ext-authz
 go 1.26.11
 
 require (
-	github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261216194454-6736155abab1
+	github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261217194559-144a35b9ee01
 	github.com/rs/zerolog v1.35.1
 	golang.org/x/oauth2 v0.38.0
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006
