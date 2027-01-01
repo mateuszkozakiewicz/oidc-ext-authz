@@ -36,6 +36,8 @@ github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261228140055-1ac2994f90
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261228140055-1ac2994f9052/go.mod h1:8aJjXHCyom83gER8bUW7Sm7hcjkyVWyyvy7NGq8yhK8=
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261230164829-3fed7c3664e1 h1:ZdH5kZp6PWtd7BvaJDA5MaydYEb7uoadpWISjKR/giE=
 github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20261230164829-3fed7c3664e1/go.mod h1:8aJjXHCyom83gER8bUW7Sm7hcjkyVWyyvy7NGq8yhK8=
+github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20270101002921-953ce525807a h1:R3pAzet6y1xkmS7MlHErzgE8Q0dtI2vtLgAWyf1Os8Q=
+github.com/envoyproxy/go-control-plane/envoy v1.40.1-0.20270101002921-953ce525807a/go.mod h1:8aJjXHCyom83gER8bUW7Sm7hcjkyVWyyvy7NGq8yhK8=
 github.com/envoyproxy/protoc-gen-validate v1.3.3 h1:MVQghNeW+LZcmXe7SY1V36Z+WFMDjpqGAGacLe2T0ds=
 github.com/envoyproxy/protoc-gen-validate v1.3.3/go.mod h1:TsndJ/ngyIdQRhMcVVGDDHINPLWB7C82oDArY51KfB0=
 github.com/envoyproxy/protoc-gen-validate v1.3.4 h1:pLBI0bZPgzMexIMvBvC72LGf2pN+6Ws4P0GHw49NnxA=
